@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOAT Order Confirmation</title>
+    
+    <style type="text/css">
+        body {
+            margin: 0;
+            padding: 0;
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #FFFFFF; 
+        }
+
+        table {
+            border-spacing: 0;
+            border-collapse: collapse;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+
+        td {
+            padding: 0;
+        }
+
+        img {
+            border: 0;
+            -ms-interpolation-mode: bicubic;
+        }
+
+        a {
+            text-decoration: none; 
+            color: #000000;
+        }
+
+        .order-summary-table {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        
+        .order-summary-label {
+            font-size: 14px;
+            color: #888888;
+            text-transform: uppercase;
+            font-weight: normal;
+        }
+        
+        .order-summary-value {
+            font-size: 14px;
+            color: #000000;
+            font-weight: normal;
+            text-align: right;
+        }
+        
+        .total-paid-label {
+            font-size: 16px;
+            color: #000000;
+            text-transform: uppercase;
+            font-weight: normal;
+        }
+        
+        .total-paid-value {
+            font-size: 16px;
+            color: #000000;
+            text-align: right;
+            font-weight: normal;
+        }
+        
+        .payment-info {
+            font-size: 12px;
+            color: #000000;
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            font-size: 16px;
+            color: #000000;
+            text-transform: uppercase;
+            font-weight: normal;
+        }
+
+        /* Responsive styles */
+        @media screen and (max-width: 600px) {
+            .main-content-table {
+                width: 100% !important;
+            }
+            .content-padding {
+                padding: 0 20px !important;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin: 0; padding: 0; min-width: 100%; background-color: #FFFFFF;">
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation"
+        style="min-width: 100%; background-color: #FFFFFF;">
+        <tr>
+            <td align="center" style="padding: 0;">
+                
+                <table class="main-content-table" width="600" border="0" cellpadding="0" cellspacing="0"
+                    role="presentation" style="width: 600px; background-color: #ffffff; border: 1px solid #000000; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+                    
+                    <tr>
+                        <td style="padding: 30px 40px 15px 40px;">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                <tr>
+                                    <td align="left" style="font-size: 16px; color: #000000; letter-spacing: 1px;">
+                                        GOAT
+                                    </td>
+                                    <td align="right" style="font-size: 12px; color: #000000;">
+                                        <a href="#" style="color: #000000; text-decoration: none; text-transform: uppercase;">SHOP</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="padding: 0 40px;">
+                            <div style="border-top: 1px solid #000000;"></div>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td align="center" style="padding: 30px 40px 10px 40px;">
+                            <h1
+                                style="font-size: 24px; line-height: 30px; font-weight: normal; color: #000000; margin: 0;">
+                                Thank you for your order
+                            </h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center" style="padding: 0 40px 30px 40px;">
+                            <p
+                                style="font-size: 14px; line-height: 20px; color: #000000; margin: 0;">
+                                Your products have been pre-authenticated by our specialists and are shipping directly to you from GOAT.
+                            </p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center" style="padding: 0 40px 30px 40px;">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation"
+                                style="border: 1px solid #000000;">
+                                <tr>
+                                    <td align="center" style="padding: 15px 0 15px 0; border-bottom: 1px solid #000000;">
+                                        <a href="#" style="font-size: 14px; color: #000000; text-transform: uppercase; text-decoration: underline;">
+                                            ORDER #{{orderNumber}}
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td align="center" style="padding: 0;">
+                                        <img src="{{imageUrl}}" alt="{{productName}}" width="350"
+                                            style="display: block; width: 350px; max-width: 100%; height: auto; border: 0; margin: 0 auto;">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td align="center" style="padding: 10px 0 20px 0;">
+                                        <span style="font-size: 12px; color: #888888; display: block;">73747</span>
+                                        <span style="font-size: 14px; color: #000000; text-transform: uppercase;">{{productName}}</span>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center" style="padding: 0 40px 30px 40px;">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation"
+                                style="border: 1px solid #000000;">
+                                <tr>
+                                    <td align="center" style="padding: 30px;">
+                                        <p style="font-size: 10px; color: #888888; margin-bottom: 5px; text-transform: uppercase;">WE WANT YOUR FEEDBACK</p>
+                                        <h2 style="font-size: 18px; line-height: 24px; font-weight: normal; color: #000000; margin: 0 0 20px 0;">
+                                            Complete our quick survey and be entered to win $250 in GOAT Credit!*
+                                        </h2>
+                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                            <tr>
+                                                <td align="center" style="border: 1px solid #000000; padding: 12px 30px;">
+                                                    <a href="#" target="_blank"
+                                                        style="font-size: 14px; color: #000000; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; display: block;">
+                                                        ENTER TO WIN
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- ITEM SUMMARY Section -->
+                    <tr>
+                        <td align="left" style="padding: 0 40px 25px 40px;">
+                            <h3 class="section-title" style="margin: 0;">
+                                ITEM SUMMARY
+                            </h3>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="padding: 0 40px 40px 40px;">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border: 1px solid #000000;">
+                                <tr>
+                                    <td style="padding: 20px 25px 15px 25px; font-size: 14px; color: #888888; width: 50%; text-transform: uppercase;">PRODUCT NAME</td>
+                                    <td style="padding: 20px 25px 15px 25px; font-size: 14px; color: #000000; text-align: right; text-transform: uppercase;">{{productName}}</td>
+                                </tr>
+                                
+                                <tr>
+                                    <td style="padding: 15px 25px 15px 25px; font-size: 14px; color: #888888; border-top: 1px solid #e0e0e0; text-transform: uppercase;">SIZE</td>
+                                    <td style="padding: 15px 25px 15px 25px; font-size: 14px; color: #000000; text-align: right; border-top: 1px solid #e0e0e0; text-transform: uppercase;">{{size}}</td>
+                                </tr>
+                                
+                                <tr>
+                                    <td style="padding: 15px 25px 15px 25px; font-size: 14px; color: #888888; border-top: 1px solid #e0e0e0; text-transform: uppercase;">COLOR</td>
+                                    <td style="padding: 15px 25px 15px 25px; font-size: 14px; color: #000000; text-align: right; border-top: 1px solid #e0e0e0; text-transform: uppercase;">{{color}}</td>
+                                </tr>
+                                
+                                <tr>
+                                    <td style="padding: 15px 25px 20px 25px; font-size: 14px; color: #888888; border-top: 1px solid #e0e0e0; text-transform: uppercase;">RETURN POLICY</td>
+                                    <td style="padding: 15px 25px 20px 25px; font-size: 14px; color: #000000; text-align: right; border-top: 1px solid #e0e0e0;">
+                                        <a href="#" style="color: #000000; text-decoration: underline;">RETURNABLE FOR SITE CREDIT</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- ORDER SUMMARY Section -->
+                    <tr>
+                        <td align="left" style="padding: 0 40px 25px 40px;">
+                            <h3 class="section-title" style="margin: 0;">
+                                ORDER SUMMARY
+                            </h3>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="padding: 0 40px 40px 40px;">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" class="order-summary-table" style="border: 1px solid #000000;">
+                                <tr>
+                                    <td style="padding: 20px 25px 15px 25px;" class="order-summary-label">SUBTOTAL</td>
+                                    <td style="padding: 20px 25px 15px 25px;" class="order-summary-value">${{price}}</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 15px 25px 15px 25px; border-top: 1px solid #e0e0e0;" class="order-summary-label">SHIPPING</td>
+                                    <td style="padding: 15px 25px 15px 25px; border-top: 1px solid #e0e0e0;" class="order-summary-value">$25.00</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 15px 25px 15px 25px; border-top: 1px solid #e0e0e0;" class="order-summary-label">VERIFICATION</td>
+                                    <td style="padding: 15px 25px 15px 25px; border-top: 1px solid #e0e0e0;" class="order-summary-value">FREE</td>
+                                </tr>
+                                
+                                <tr>
+                                    <td style="padding: 20px 25px 15px 25px; border-top: 1px solid #000000;" class="total-paid-label">TOTAL PAID</td>
+                                    <td style="padding: 20px 25px 15px 25px; border-top: 1px solid #000000;" class="total-paid-value">${{totalPrice}}</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 15px 25px 20px 25px; font-size: 12px; color: #000000; text-transform: uppercase;" colspan="2">ENDING IN {{lastFourDigits}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="left" style="padding: 0 40px 25px 40px;">
+                            <h3 class="section-title" style="margin: 0;">
+                                SHIPPING ADDRESS
+                            </h3>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="padding: 0 40px 40px 40px;">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation"
+                                style="border: 1px solid #000000;">
+                                <tr>
+                                    <td style="padding: 25px;">
+                                        <p style="font-size: 14px; line-height: 20px; color: #000000; margin: 0 0 10px 0; text-transform: uppercase;">
+                                            {{customerName}}
+                                        </p>
+                                        <p style="font-size: 14px; line-height: 20px; color: #000000; margin: 0; text-transform: uppercase;">
+                                            {{addressLine1}}
+                                            <br>{{addressLine2}}
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center" style="padding: 0 40px 30px 40px;">
+                            <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                <tr>
+                                    <td align="center" style="border: 1px solid #000000; padding: 15px 40px;">
+                                        <a href="#" target="_blank"
+                                            style="font-size: 14px; color: #000000; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; display: block;">
+                                            VIEW ORDER STATUS
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td style="padding: 0 40px;">
+                            <div style="border-top: 1px solid #000000;"></div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="left" style="padding: 30px 40px 25px 40px;">
+                            <h3 class="section-title" style="margin: 0;">
+                                TOP QUESTIONS
+                            </h3>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="padding: 0 40px 40px 40px;">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border: 1px solid #000000;">
+                                <tr>
+                                    <td style="padding: 20px 25px; font-size: 14px; color: #000000; border-bottom: 1px solid #e0e0e0;">
+                                        When will I receive my order?
+                                    </td>
+                                    <td align="right" style="padding: 20px 25px; font-size: 14px; color: #000000; border-bottom: 1px solid #e0e0e0;">
+                                        &gt;
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px 25px; font-size: 14px; color: #000000; border-bottom: 1px solid #e0e0e0;">
+                                        How do I cancel this order?
+                                    </td>
+                                    <td align="right" style="padding: 20px 25px; font-size: 14px; color: #000000; border-bottom: 1px solid #e0e0e0;">
+                                        &gt;
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px 25px; font-size: 14px; color: #000000; border-bottom: 1px solid #e0e0e0;">
+                                        How do I update my shipping address?
+                                    </td>
+                                    <td align="right" style="padding: 20px 25px; font-size: 14px; color: #000000; border-bottom: 1px solid #e0e0e0;">
+                                        &gt;
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px 25px; font-size: 14px; color: #000000;">
+                                        Will I be able to return this item?
+                                    </td>
+                                    <td align="right" style="padding: 20px 25px; font-size: 14px; color: #000000;">
+                                        &gt;
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="padding: 0 40px;">
+                            <div style="border-top: 1px solid #000000;"></div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center" style="padding: 30px 40px 30px 40px;">
+                            <p style="font-size: 10px; color: #000000; margin-bottom: 5px; text-transform: uppercase;">HAVE MORE QUESTIONS?</p>
+                            <p style="font-size: 12px; color: #000000; margin: 0;">
+                                <a href="#" style="color: #000000; text-decoration: underline; text-transform: uppercase;">VISIT OUR FAQ</a> OR EMAIL <a href="mailto:SUPPORT@GOAT.COM" style="color: #000000; text-decoration: underline; text-transform: uppercase;">SUPPORT@GOAT.COM</a>
+                            </p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center" style="background-color: #000000; padding: 30px 40px;">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                <tr>
+                                    <td align="center" style="padding-bottom: 15px;">
+                                        <p style="font-size: 12px; margin: 0;">
+                                            <a href="mailto:SUPPORT@GOAT.COM" style="color: #ffffff; text-decoration: underline; text-transform: uppercase;">SUPPORT@GOAT.COM</a> | <a href="#" style="color: #ffffff; text-decoration: underline; text-transform: uppercase;">DOWNLOAD GOAT APP</a>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td align="center" style="padding-bottom: 20px;">
+                                        <a href="#"><img src="https://i.imgur.com/5l3Z2k2.png" alt="Instagram" width="24" height="24" style="display: inline-block; margin: 0 5px;"></a>
+                                        <a href="#"><img src="https://i.imgur.com/8Q7O0k4.png" alt="Facebook" width="24" height="24" style="display: inline-block; margin: 0 5px;"></a>
+                                        <a href="#"><img src="https://i.imgur.com/1GZl4rD.png" alt="Twitter" width="24" height="24" style="display: inline-block; margin: 0 5px;"></a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td align="center">
+                                        <p style="font-size: 12px; color: #ffffff; margin: 0;">
+                                            &copy; GOAT All Rights Reserved | <a href="#" style="color: #ffffff; text-decoration: underline;">Terms</a>
+                                        </p>
+                                        <p style="font-size: 12px; color: #ffffff; margin: 5px 0 10px 0;">
+                                            3960 Landmark St, Culver City, CA 90232
+                                        </p>
+                                        <p style="font-size: 10px; color: #ffffff; margin: 0;">
+                                            *Click here for survey terms & conditions.
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                </table>
+                </td>
+        </tr>
+    </table>
+</body>
+</html>
